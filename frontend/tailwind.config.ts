@@ -1,8 +1,8 @@
 import type { Config } from "tailwindcss";
-import typography from "typography-stylecss";
+import twUtils from "tw-style-utils";
 
 const config: Config = {
-  plugins: [typography]
+  plugins: [twUtils]
 };
 
 export default config;
